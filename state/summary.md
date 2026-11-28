@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-11-28 16:17 America/Edmonton (2026-11-28T22:17:29Z)
+Generated: 2026-11-28 17:04 America/Edmonton (2026-11-28T23:04:23Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -10,6 +10,7 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - DSS-63 (Madrid): 2026-11-28 04:11 America/Edmonton (2026-11-28T10:11:38Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-11-28 11:18 America/Edmonton (2026-11-28T17:18:12Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-11-28 12:04 America/Edmonton (2026-11-28T18:04:13Z); X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-11-28 17:04 America/Edmonton (2026-11-28T23:04:18Z) → ongoing; X-band 40.04 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
 - DSS-43 (Canberra): 2026-11-27 18:48 America/Edmonton (2026-11-28T00:48:18Z); X-band 0 bps, -160 dBm; 1 sample(s)
@@ -37,6 +38,7 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - 2026-11-28 05:03 America/Edmonton (2026-11-28T11:03:44Z) — VGR2 signal lost on DSS-36
 - 2026-11-28 11:18 America/Edmonton (2026-11-28T17:18:12Z) — VGR1 signal acquired on DSS-63 (Madrid, X 40 bps, -160 dBm)
 - 2026-11-28 12:55 America/Edmonton (2026-11-28T18:55:49Z) — VGR1 signal lost on DSS-63
+- 2026-11-28 17:04 America/Edmonton (2026-11-28T23:04:18Z) — VGR1 new antenna on DSS-43 (Canberra, X 40.04 bps, -160 dBm)
 
 ## Offline / anomalous dishes (latest snapshot)
 
@@ -45,16 +47,16 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-11-28 16:00 America/Edmonton (2026-11-28T22:00:00Z)
-Wind: 100° at 10 kt
+Observed: 2026-11-28 17:00 America/Edmonton (2026-11-28T23:00:00Z)
+Wind: 050° at 12 kt
 Visibility: 10+ SM
-Ceiling: 4500 ft
-Raw: `METAR PHNL 282153Z 10010KT 10SM FEW025 FEW035 BKN045 25/16 A3007 RMK AO2 SLP184 T02500156 $`
+Ceiling: none (no BKN/OVC layer)
+Raw: `METAR PHNL 282253Z 05012KT 10SM FEW025 FEW035 SCT045 26/14 A3004 RMK AO2 SLP171 SHRA NE T02610144 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 
-- 08R (080°): crosswind 3.4 kt from the right, headwind 9.4 kt
-- 26L (260°): crosswind 3.4 kt from the left, tailwind 9.4 kt
-- 04R (040°): crosswind 8.7 kt from the right, headwind 5 kt
-- 22L (220°): crosswind 8.7 kt from the left, tailwind 5 kt
+- 08R (080°): crosswind 6 kt from the left, headwind 10.4 kt
+- 26L (260°): crosswind 6 kt from the right, tailwind 10.4 kt
+- 04R (040°): crosswind 2.1 kt from the right, headwind 11.8 kt
+- 22L (220°): crosswind 2.1 kt from the left, tailwind 11.8 kt
