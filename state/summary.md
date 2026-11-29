@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-11-29 10:11 America/Edmonton (2026-11-29T16:11:59Z)
+Generated: 2026-11-29 11:05 America/Edmonton (2026-11-29T17:05:22Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -27,7 +27,6 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Notable events
 
-- 2026-11-28 11:18 America/Edmonton (2026-11-28T17:18:12Z) — VGR1 signal acquired on DSS-63 (Madrid, X 40 bps, -160 dBm)
 - 2026-11-28 12:55 America/Edmonton (2026-11-28T18:55:49Z) — VGR1 signal lost on DSS-63
 - 2026-11-28 17:04 America/Edmonton (2026-11-28T23:04:18Z) — VGR1 new antenna on DSS-43 (Canberra, X 40.04 bps, -160 dBm)
 - 2026-11-28 21:43 America/Edmonton (2026-11-29T03:43:07Z) — VGR1 signal lost on DSS-43
@@ -44,16 +43,16 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-11-29 10:03 America/Edmonton (2026-11-29T16:03:00Z)
-Wind: 320° at 7 kt
-Visibility: 7 SM
-Ceiling: 2200 ft
-Raw: `SPECI PHNL 291603Z 32007KT 7SM RA FEW015 BKN022 OVC035 20/19 A3007 RMK AO2 VIS W-NW 2 1/2 P0004 T02000189 $`
+Observed: 2026-11-29 11:00 America/Edmonton (2026-11-29T17:00:00Z)
+Wind: 320° at 5 kt
+Visibility: 10+ SM
+Ceiling: 3600 ft
+Raw: `METAR PHNL 291653Z 32005KT 10SM SCT020 BKN036 OVC070 20/18 A3007 RMK AO2 RAE14 SLP183 SHRA NE-E AND W P0006 T02000183 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 
-- 08R (080°): crosswind 6.1 kt from the left, tailwind 3.5 kt
-- 26L (260°): crosswind 6.1 kt from the right, headwind 3.5 kt
-- 04R (040°): crosswind 6.9 kt from the left, headwind 1.2 kt
-- 22L (220°): crosswind 6.9 kt from the right, tailwind 1.2 kt
+- 08R (080°): crosswind 4.3 kt from the left, tailwind 2.5 kt
+- 26L (260°): crosswind 4.3 kt from the right, headwind 2.5 kt
+- 04R (040°): crosswind 4.9 kt from the left, headwind 0.9 kt
+- 22L (220°): crosswind 4.9 kt from the right, tailwind 0.9 kt
