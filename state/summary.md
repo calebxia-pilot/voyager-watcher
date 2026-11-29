@@ -1,12 +1,11 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-11-29 11:05 America/Edmonton (2026-11-29T17:05:22Z)
+Generated: 2026-11-29 11:51 America/Edmonton (2026-11-29T17:51:47Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
 
 ### Voyager 1 (VGR1)
-- DSS-63 (Madrid): 2026-11-28 11:18 America/Edmonton (2026-11-28T17:18:12Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-11-28 12:04 America/Edmonton (2026-11-28T18:04:13Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-11-28 17:04 America/Edmonton (2026-11-28T23:04:18Z); X-band 40.04 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-11-28 17:47 America/Edmonton (2026-11-28T23:47:24Z); X-band 40 bps, -160 dBm; 1 sample(s)
