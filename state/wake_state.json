@@ -1,18 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-11-29T18:37:31Z",
+    "ts_utc": "2026-11-29T19:36:54Z",
     "ok": true,
     "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-11-27T16:03:12Z",
-      "event_time_utc": "2026-11-27T16:03:09Z",
-      "delivered": true
-    },
     {
       "event": "phnl_crosswind",
       "time_utc": "2026-11-27T21:01:37Z",
@@ -29,6 +23,12 @@
       "event": "power_dip",
       "time_utc": "2026-11-29T13:44:49Z",
       "event_time_utc": "2026-11-29T12:33:46Z",
+      "delivered": true
+    },
+    {
+      "event": "phnl_crosswind",
+      "time_utc": "2026-11-29T19:37:01Z",
+      "event_time_utc": "2026-11-29T19:00:00.000Z",
       "delivered": true
     }
   ],
