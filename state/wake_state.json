@@ -1,24 +1,15 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-11-29T11:36:25Z",
+    "ts_utc": "2026-11-29T12:33:46Z",
     "ok": true,
     "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-63",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 40.0
-      },
       {
         "spacecraft": "VGR2",
         "dish": "DSS-43",
         "station": "Canberra",
         "signal_active": true,
-        "power_dbm": -150.0,
+        "power_dbm": -160.0,
         "band": "X",
         "data_rate_bps": 160.0
       }
@@ -69,6 +60,11 @@
       "delivered": true
     }
   ],
-  "queue": null,
+  "queue": {
+    "event": "power_dip",
+    "detail": "VGR2 received-power dip on DSS-43: -150 → -160 dBm (10.0 dB). Band X, rate 160 bps.",
+    "time_utc": "2026-11-29T12:33:46Z",
+    "detected_utc": "2026-11-29T12:33:54Z"
+  },
   "feed_down_since": null
 }
