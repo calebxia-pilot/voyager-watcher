@@ -1,7 +1,7 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-11-30T14:12:49Z",
+    "ts_utc": "2026-11-30T15:27:04Z",
     "ok": true,
     "contacts": [
       {
@@ -12,15 +12,6 @@
         "power_dbm": -160.0,
         "band": "X",
         "data_rate_bps": 40.0
-      },
-      {
-        "spacecraft": "VGR2",
-        "dish": "DSS-43",
-        "station": "Canberra",
-        "signal_active": false,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 0.0
       }
     ],
     "anomalous": []
