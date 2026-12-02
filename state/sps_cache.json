@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-02T13:50:34Z",
- "start": "2026-336T07:50:34",
- "end": "2026-337T07:50:34",
+ "fetched_utc": "2026-12-02T16:02:06Z",
+ "start": "2026-336T10:02:06",
+ "end": "2026-337T10:02:06",
  "items": [
   {
    "soecode": "A",
@@ -14,7 +14,7 @@
    "endtime": "2026-337T03:35:00",
    "starttime": "2026-336T21:40:00",
    "eot": "2026-337T03:20:00",
-   "version": 99,
+   "version": 100,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11985352,
@@ -34,7 +34,7 @@
    "endtime": "2026-337T13:40:00",
    "starttime": "2026-337T07:35:00",
    "eot": "2026-337T13:20:00",
-   "version": 99,
+   "version": 100,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11809812,
