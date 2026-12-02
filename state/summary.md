@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-01 16:28 America/Edmonton (2026-12-01T22:28:52Z)
+Generated: 2026-12-01 18:11 America/Edmonton (2026-12-02T00:11:42Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -23,26 +23,23 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Offline / anomalous dishes (latest snapshot)
 
-- DSS-14 (Goldstone): offline — Engineering Upgrades
-- DSS-26 (Goldstone): offline — Antenna Corrective Maintenance
-- DSS-23 (Goldstone): offline — Antenna Preventative Maintenance
-- DSS-55 (Madrid): offline — Engineering Upgrades
 - DSS-54 (Madrid): offline — Antenna Calibration
+- DSS-55 (Madrid): offline — Engineering Upgrades
 - DSS-34 (Canberra): offline — Antenna Preventative Maintenance
 
 ## Latest PHNL wind
 
-Observed: 2026-12-01 16:00 America/Edmonton (2026-12-01T22:00:00Z)
-Wind: 060° at 16 kt, gusting 24 kt
+Observed: 2026-12-01 18:00 America/Edmonton (2026-12-02T00:00:00Z)
+Wind: 070° at 14 kt, gusting 25 kt
 Visibility: 10+ SM
 Ceiling: none (no BKN/OVC layer)
-Raw: `METAR PHNL 012153Z 06016G24KT 10SM FEW025 FEW040 28/18 A3011 RMK AO2 PK WND 08026/2131 SLP197 T02780183 $`
+Raw: `METAR PHNL 012353Z 07014G25KT 10SM FEW025 SCT040 SCT100 28/19 A3007 RMK AO2 SLP181 T02780189 10289 20233 56023 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 Gust values in parentheses.
 
-- 08R (080°): crosswind 5.5 kt from the left, headwind 15 kt (gust: 8.2 kt cross, HW 22.6 kt)
-- 26L (260°): crosswind 5.5 kt from the right, tailwind 15 kt (gust: 8.2 kt cross, TW 22.6 kt)
-- 04R (040°): crosswind 5.5 kt from the right, headwind 15 kt (gust: 8.2 kt cross, HW 22.6 kt)
-- 22L (220°): crosswind 5.5 kt from the left, tailwind 15 kt (gust: 8.2 kt cross, TW 22.6 kt)
+- 08R (080°): crosswind 2.4 kt from the left, headwind 13.8 kt (gust: 4.3 kt cross, HW 24.6 kt)
+- 26L (260°): crosswind 2.4 kt from the right, tailwind 13.8 kt (gust: 4.3 kt cross, TW 24.6 kt)
+- 04R (040°): crosswind 7 kt from the right, headwind 12.1 kt (gust: 12.5 kt cross, HW 21.7 kt)
+- 22L (220°): crosswind 7 kt from the left, tailwind 12.1 kt (gust: 12.5 kt cross, TW 21.7 kt)
