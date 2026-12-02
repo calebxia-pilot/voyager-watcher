@@ -1,24 +1,23 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-02 05:52 America/Edmonton (2026-12-02T11:52:18Z)
+Generated: 2026-12-02 07:50 America/Edmonton (2026-12-02T13:50:34Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
 
 ### Voyager 1 (VGR1)
-- DSS-63 (Madrid): 2026-12-01 06:32 America/Edmonton (2026-12-01T12:32:36Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-02 03:31 America/Edmonton (2026-12-02T09:31:31Z); X-band 40 bps, -160 dBm; 1 sample(s)
-- DSS-63 (Madrid): 2026-12-02 05:52 America/Edmonton (2026-12-02T11:52:14Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-02 05:52 America/Edmonton (2026-12-02T11:52:14Z); X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-02 07:50 America/Edmonton (2026-12-02T13:50:27Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
-- DSS-43 (Canberra): 2026-12-01 06:32 America/Edmonton (2026-12-01T12:32:36Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-01 08:44 America/Edmonton (2026-12-01T14:44:44Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-02 03:31 America/Edmonton (2026-12-02T09:31:31Z); X-band 160 bps, -160 dBm; 1 sample(s)
-- DSS-43 (Canberra): 2026-12-02 05:52 America/Edmonton (2026-12-02T11:52:14Z) → ongoing; X-band 160 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-02 05:52 America/Edmonton (2026-12-02T11:52:14Z); X-band 160 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-02 07:50 America/Edmonton (2026-12-02T13:50:27Z) → ongoing; X-band 160 bps, -160 dBm; 1 sample(s)
 
 ## Notable events
 
-- 2026-12-01 08:44 America/Edmonton (2026-12-01T14:44:44Z) — VGR1 signal lost on DSS-63
 - 2026-12-01 10:38 America/Edmonton (2026-12-01T16:38:22Z) — VGR2 signal lost on DSS-43
 - 2026-12-02 03:31 America/Edmonton (2026-12-02T09:31:31Z) — VGR1 signal acquired on DSS-63 (Madrid, X 40 bps, -160 dBm)
 - 2026-12-02 03:31 America/Edmonton (2026-12-02T09:31:31Z) — VGR2 signal acquired on DSS-43 (Canberra, X 160 bps, -160 dBm)
@@ -32,16 +31,16 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-12-02 05:00 America/Edmonton (2026-12-02T11:00:00Z)
-Wind: 070° at 9 kt
+Observed: 2026-12-02 07:00 America/Edmonton (2026-12-02T13:00:00Z)
+Wind: 060° at 11 kt
 Visibility: 10+ SM
-Ceiling: 7500 ft
-Raw: `METAR PHNL 021053Z 07009KT 10SM FEW022 SCT041 BKN075 23/18 A3013 RMK AO2 RAB04E14 SLP202 P0000 T02330178 $`
+Ceiling: none (no BKN/OVC layer)
+Raw: `METAR PHNL 021253Z 06011KT 10SM FEW022 FEW036 24/17 A3010 RMK AO2 SLP193 T02390172 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 
-- 08R (080°): crosswind 1.6 kt from the left, headwind 8.9 kt
-- 26L (260°): crosswind 1.6 kt from the right, tailwind 8.9 kt
-- 04R (040°): crosswind 4.5 kt from the right, headwind 7.8 kt
-- 22L (220°): crosswind 4.5 kt from the left, tailwind 7.8 kt
+- 08R (080°): crosswind 3.8 kt from the left, headwind 10.3 kt
+- 26L (260°): crosswind 3.8 kt from the right, tailwind 10.3 kt
+- 04R (040°): crosswind 3.8 kt from the right, headwind 10.3 kt
+- 22L (220°): crosswind 3.8 kt from the left, tailwind 10.3 kt
