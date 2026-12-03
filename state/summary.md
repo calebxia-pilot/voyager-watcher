@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-03 12:38 America/Edmonton (2026-12-03T18:38:32Z)
+Generated: 2026-12-03 14:46 America/Edmonton (2026-12-03T20:46:51Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -33,16 +33,17 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-12-03 12:00 America/Edmonton (2026-12-03T18:00:00Z)
-Wind: 080° at 8 kt
+Observed: 2026-12-03 14:00 America/Edmonton (2026-12-03T20:00:00Z)
+Wind: 050° at 13 kt, gusting 18 kt
 Visibility: 10+ SM
 Ceiling: none (no BKN/OVC layer)
-Raw: `METAR PHNL 031753Z 08008KT 10SM FEW024 SCT040 23/18 A3012 RMK AO2 RAB1657E33 SLP200 P0000 60000 T02280183 10228 20211 53013 $`
+Raw: `METAR PHNL 031953Z 05013G18KT 10SM FEW024 SCT044 26/18 A3013 RMK AO2 RAB37E49 SLP204 P0000 T02560183 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
+Gust values in parentheses.
 
-- 08R (080°): no crosswind, headwind 8 kt
-- 26L (260°): no crosswind, tailwind 8 kt
-- 04R (040°): crosswind 5.1 kt from the right, headwind 6.1 kt
-- 22L (220°): crosswind 5.1 kt from the left, tailwind 6.1 kt
+- 08R (080°): crosswind 6.5 kt from the left, headwind 11.3 kt (gust: 9 kt cross, HW 15.6 kt)
+- 26L (260°): crosswind 6.5 kt from the right, tailwind 11.3 kt (gust: 9 kt cross, TW 15.6 kt)
+- 04R (040°): crosswind 2.3 kt from the right, headwind 12.8 kt (gust: 3.1 kt cross, HW 17.7 kt)
+- 22L (220°): crosswind 2.3 kt from the left, tailwind 12.8 kt (gust: 3.1 kt cross, TW 17.7 kt)
