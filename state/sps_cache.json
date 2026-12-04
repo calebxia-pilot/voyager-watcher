@@ -1,28 +1,8 @@
 {
- "fetched_utc": "2026-12-04T02:46:31Z",
- "start": "2026-337T20:46:31",
- "end": "2026-338T20:46:31",
+ "fetched_utc": "2026-12-04T06:25:11Z",
+ "start": "2026-338T00:25:11",
+ "end": "2026-339T00:25:11",
  "items": [
-  {
-   "soecode": "D",
-   "week": 49,
-   "activity": "HP TLCS0450 U/L ",
-   "year": 2026,
-   "bot": "2026-338T00:50:00",
-   "nib": " ",
-   "projuser": "VGR1",
-   "endtime": "2026-338T06:35:00",
-   "starttime": "2026-338T00:00:00",
-   "eot": "2026-338T06:20:00",
-   "version": 109,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11809810,
-   "scheduleitemid": 23593009,
-   "configcode": "0060",
-   "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
-  },
   {
    "soecode": "A",
    "week": 49,
