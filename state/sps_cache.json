@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-04T06:25:11Z",
- "start": "2026-338T00:25:11",
- "end": "2026-339T00:25:11",
+ "fetched_utc": "2026-12-04T07:57:42Z",
+ "start": "2026-338T01:57:42",
+ "end": "2026-339T01:57:42",
  "items": [
   {
    "soecode": "A",
@@ -21,6 +21,26 @@
    "scheduleitemid": 23593007,
    "configcode": "N00K",
    "facility": 63,
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "A",
+   "week": 49,
+   "activity": "ARY S           ",
+   "year": 2026,
+   "bot": "2026-338T06:20:00",
+   "nib": " ",
+   "projuser": "VGR2",
+   "endtime": "2026-338T10:35:00",
+   "starttime": "2026-338T05:55:00",
+   "eot": "2026-338T10:20:00",
+   "version": 109,
+   "activitytype": "ARRAY",
+   "wrkcat": "1A1",
+   "activityid": 11985346,
+   "scheduleitemid": 23593008,
+   "configcode": "N00K",
+   "facility": 35,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   },
   {
@@ -46,21 +66,21 @@
   {
    "soecode": "A",
    "week": 49,
-   "activity": "ARY S           ",
+   "activity": "CMD D/L         ",
    "year": 2026,
-   "bot": "2026-338T06:20:00",
+   "bot": "2026-339T01:15:00",
    "nib": " ",
    "projuser": "VGR2",
-   "endtime": "2026-338T10:35:00",
-   "starttime": "2026-338T05:55:00",
-   "eot": "2026-338T10:20:00",
+   "endtime": "2026-339T05:50:00",
+   "starttime": "2026-339T00:50:00",
+   "eot": "2026-339T05:30:00",
    "version": 109,
-   "activitytype": "ARRAY",
+   "activitytype": "SSPA",
    "wrkcat": "1A1",
-   "activityid": 11985346,
-   "scheduleitemid": 23593008,
+   "activityid": 12005595,
+   "scheduleitemid": 23806186,
    "configcode": "N00K",
-   "facility": 35,
+   "facility": 43,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   }
  ]
