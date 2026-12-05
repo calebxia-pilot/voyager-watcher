@@ -1,18 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-05T19:55:46Z",
+    "ts_utc": "2026-12-05T20:46:48Z",
     "ok": true,
     "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-03T14:11:21Z",
-      "event_time_utc": "2026-12-03T04:19:43Z",
-      "delivered": true
-    },
     {
       "event": "voyager_acquired",
       "time_utc": "2026-12-04T02:46:31Z",
@@ -35,6 +29,12 @@
       "event": "voyager_lost",
       "time_utc": "2026-12-05T13:52:54Z",
       "event_time_utc": "2026-12-05T11:40:14Z",
+      "delivered": true
+    },
+    {
+      "event": "phnl_crosswind",
+      "time_utc": "2026-12-05T20:46:51Z",
+      "event_time_utc": "2026-12-05T20:00:00.000Z",
       "delivered": true
     }
   ],
