@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:59Z)
+Generated: 2026-12-05 05:40 America/Edmonton (2026-12-05T11:40:24Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -9,14 +9,15 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - DSS-63 (Madrid): 2026-12-05 02:01 America/Edmonton (2026-12-05T08:01:44Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-05 02:55 America/Edmonton (2026-12-05T08:55:27Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-05 03:51 America/Edmonton (2026-12-05T09:51:24Z); X-band 40 bps, -160 dBm; 1 sample(s)
-- DSS-63 (Madrid): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z); X-band 40 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
 - DSS-43 (Canberra): 2026-12-04 19:51 America/Edmonton (2026-12-05T01:51:15Z); X-band 160 bps, -150 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-04 20:50 America/Edmonton (2026-12-05T02:50:03Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-04 21:49 America/Edmonton (2026-12-05T03:49:26Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-04 22:48 America/Edmonton (2026-12-05T04:48:04Z); X-band 160 bps, -160 dBm; 1 sample(s)
-- DSS-43 (Canberra): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z) → ongoing; X-band 160 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z); X-band 160 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-05 05:40 America/Edmonton (2026-12-05T11:40:14Z) → ongoing; X-band 160 bps, -160 dBm; 1 sample(s)
 
 ## Notable events
 
@@ -25,6 +26,7 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - 2026-12-04 23:45 America/Edmonton (2026-12-05T05:45:26Z) — VGR2 signal lost on DSS-43
 - 2026-12-05 02:01 America/Edmonton (2026-12-05T08:01:44Z) — VGR1 signal acquired on DSS-63 (Madrid, X 40 bps, -160 dBm)
 - 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z) — VGR2 signal acquired on DSS-43 (Canberra, X 160 bps, -160 dBm)
+- 2026-12-05 05:40 America/Edmonton (2026-12-05T11:40:14Z) — VGR1 signal lost on DSS-63
 
 ## Offline / anomalous dishes (latest snapshot)
 
@@ -33,17 +35,17 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-12-05 04:00 America/Edmonton (2026-12-05T10:00:00Z)
-Wind: 050° at 15 kt, gusting 24 kt
+Observed: 2026-12-05 05:00 America/Edmonton (2026-12-05T11:00:00Z)
+Wind: 070° at 15 kt, gusting 24 kt
 Visibility: 10+ SM
-Ceiling: 3500 ft
-Raw: `METAR PHNL 050953Z 05015G24KT 10SM -RA FEW020 BKN035 BKN100 OVC170 23/20 A3013 RMK AO2 RAB46 SLP202 PCPN VRY LGT P0000 T02330200 402720222 $`
+Ceiling: 13000 ft
+Raw: `METAR PHNL 051053Z 07015G24KT 10SM FEW020 SCT035 SCT100 BKN130 24/19 A3012 RMK AO2 RAE05 SLP199 P0000 T02390189 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 Gust values in parentheses.
 
-- 08R (080°): crosswind 7.5 kt from the left, headwind 13 kt (gust: 12 kt cross, HW 20.8 kt)
-- 26L (260°): crosswind 7.5 kt from the right, tailwind 13 kt (gust: 12 kt cross, TW 20.8 kt)
-- 04R (040°): crosswind 2.6 kt from the right, headwind 14.8 kt (gust: 4.2 kt cross, HW 23.6 kt)
-- 22L (220°): crosswind 2.6 kt from the left, tailwind 14.8 kt (gust: 4.2 kt cross, TW 23.6 kt)
+- 08R (080°): crosswind 2.6 kt from the left, headwind 14.8 kt (gust: 4.2 kt cross, HW 23.6 kt)
+- 26L (260°): crosswind 2.6 kt from the right, tailwind 14.8 kt (gust: 4.2 kt cross, TW 23.6 kt)
+- 04R (040°): crosswind 7.5 kt from the right, headwind 13 kt (gust: 12 kt cross, HW 20.8 kt)
+- 22L (220°): crosswind 7.5 kt from the left, tailwind 13 kt (gust: 12 kt cross, TW 20.8 kt)
