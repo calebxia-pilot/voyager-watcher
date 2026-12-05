@@ -1,19 +1,17 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-05 02:55 America/Edmonton (2026-12-05T08:55:37Z)
+Generated: 2026-12-05 03:51 America/Edmonton (2026-12-05T09:51:29Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
 
 ### Voyager 1 (VGR1)
-- DSS-63 (Madrid): 2026-12-04 03:07 America/Edmonton (2026-12-04T09:07:52Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-04 04:18 America/Edmonton (2026-12-04T10:18:00Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-05 02:01 America/Edmonton (2026-12-05T08:01:44Z); X-band 40 bps, -160 dBm; 1 sample(s)
-- DSS-63 (Madrid): 2026-12-05 02:55 America/Edmonton (2026-12-05T08:55:27Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-05 02:55 America/Edmonton (2026-12-05T08:55:27Z); X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-05 03:51 America/Edmonton (2026-12-05T09:51:24Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
-- DSS-35 (Canberra): 2026-12-04 03:07 America/Edmonton (2026-12-04T09:07:52Z); X-band 0 bps, -170 dBm; 1 sample(s)
-- DSS-34 (Canberra): 2026-12-04 03:07 America/Edmonton (2026-12-04T09:07:52Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-35 (Canberra): 2026-12-04 04:18 America/Edmonton (2026-12-04T10:18:00Z); X-band 0 bps, -170 dBm; 1 sample(s)
 - DSS-34 (Canberra): 2026-12-04 04:18 America/Edmonton (2026-12-04T10:18:00Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-04 19:51 America/Edmonton (2026-12-05T01:51:15Z); X-band 160 bps, -150 dBm; 1 sample(s)
@@ -42,7 +40,7 @@ Observed: 2026-12-05 03:00 America/Edmonton (2026-12-05T09:00:00Z)
 Wind: 070° at 13 kt, gusting 18 kt
 Visibility: 10+ SM
 Ceiling: 9000 ft
-Raw: `METAR PHNL 050853Z 07013G18KT 10SM FEW025 FEW035 BKN090 23/19 A3014 RMK AO2 RAE02 SLP205 P0000 60000 T02330194 58002 $ `
+Raw: `METAR PHNL 050853Z 07013G18KT 10SM FEW025 FEW035 BKN090 23/19 A3014 RMK AO2 RAE02 SLP205 P0000 60000 T02330194 58002 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
