@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-06T15:18:20Z",
- "start": "2026-340T09:18:20",
- "end": "2026-341T09:18:20",
+ "fetched_utc": "2026-12-06T17:03:46Z",
+ "start": "2026-340T11:03:46",
+ "end": "2026-341T11:03:46",
  "items": [
   {
    "soecode": "A",
@@ -61,26 +61,6 @@
    "scheduleitemid": 23636967,
    "configcode": "N00K",
    "facility": 63,
-   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
-  },
-  {
-   "soecode": "A",
-   "week": 49,
-   "activity": "SCIENCE         ",
-   "year": 2026,
-   "bot": "2026-340T10:30:00",
-   "nib": " ",
-   "projuser": "VGR2",
-   "endtime": "2026-340T15:00:00",
-   "starttime": "2026-340T10:05:00",
-   "eot": "2026-340T14:40:00",
-   "version": 112,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11809804,
-   "scheduleitemid": 23593003,
-   "configcode": "N00K",
-   "facility": 43,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   },
   {
