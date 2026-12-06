@@ -1,13 +1,13 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-06T06:26:46Z",
+    "ts_utc": "2026-12-06T07:48:27Z",
     "ok": true,
     "contacts": [
       {
         "spacecraft": "VGR1",
-        "dish": "DSS-43",
-        "station": "Canberra",
+        "dish": "DSS-63",
+        "station": "Madrid",
         "signal_active": true,
         "power_dbm": -160.0,
         "band": "X",
@@ -48,6 +48,11 @@
       "delivered": true
     }
   ],
-  "queue": null,
+  "queue": {
+    "event": "unexpected_antenna",
+    "detail": "VGR1 unexpectedly appeared on DSS-63 (Madrid, X 40 bps, -160 dBm) while already tracked on DSS-43.",
+    "time_utc": "2026-12-06T07:48:27Z",
+    "detected_utc": "2026-12-06T07:48:30Z"
+  },
   "feed_down_since": null
 }
