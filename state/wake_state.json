@@ -1,18 +1,9 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-06T10:34:58Z",
+    "ts_utc": "2026-12-06T11:29:25Z",
     "ok": true,
     "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-63",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 40.0
-      },
       {
         "spacecraft": "VGR2",
         "dish": "DSS-43",
@@ -58,10 +49,10 @@
     }
   ],
   "queue": {
-    "event": "unexpected_antenna",
-    "detail": "VGR1 unexpectedly appeared on DSS-63 (Madrid, X 40 bps, -160 dBm) while already tracked on DSS-43.",
-    "time_utc": "2026-12-06T07:48:27Z",
-    "detected_utc": "2026-12-06T07:48:30Z"
+    "event": "voyager_lost",
+    "detail": "VGR1 signal lost after a gap (was on DSS-63). No dish is tracking it in the latest DSN snapshot.",
+    "time_utc": "2026-12-06T11:29:25Z",
+    "detected_utc": "2026-12-06T11:29:30Z"
   },
   "feed_down_since": null
 }
