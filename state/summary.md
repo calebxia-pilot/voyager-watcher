@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-05 23:28 America/Edmonton (2026-12-06T05:28:08Z)
+Generated: 2026-12-06 00:26 America/Edmonton (2026-12-06T06:26:48Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -12,7 +12,8 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - DSS-63 (Madrid): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-05 21:13 America/Edmonton (2026-12-06T03:13:44Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-05 22:21 America/Edmonton (2026-12-06T04:21:42Z); X-band 160 bps, -160 dBm; 1 sample(s)
-- DSS-43 (Canberra): 2026-12-05 23:28 America/Edmonton (2026-12-06T05:28:04Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-05 23:28 America/Edmonton (2026-12-06T05:28:04Z); X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-43 (Canberra): 2026-12-06 00:26 America/Edmonton (2026-12-06T06:26:46Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
 - DSS-43 (Canberra): 2026-12-05 04:45 America/Edmonton (2026-12-05T10:45:57Z); X-band 160 bps, -160 dBm; 1 sample(s)
@@ -35,16 +36,16 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-12-05 23:00 America/Edmonton (2026-12-06T05:00:00Z)
-Wind: 060° at 13 kt
+Observed: 2026-12-06 00:00 America/Edmonton (2026-12-06T06:00:00Z)
+Wind: 070° at 11 kt
 Visibility: 10+ SM
-Ceiling: none (no BKN/OVC layer)
-Raw: `METAR PHNL 060453Z 06013KT 10SM FEW025 SCT035 25/18 A3015 RMK AO2 SLP209 T02500183 $`
+Ceiling: 3500 ft
+Raw: `METAR PHNL 060553Z 07011KT 10SM FEW020 BKN035 25/19 A3016 RMK AO2 SLP213 60000 T02500189 10278 20244 51015 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 
-- 08R (080°): crosswind 4.4 kt from the left, headwind 12.2 kt
-- 26L (260°): crosswind 4.4 kt from the right, tailwind 12.2 kt
-- 04R (040°): crosswind 4.4 kt from the right, headwind 12.2 kt
-- 22L (220°): crosswind 4.4 kt from the left, tailwind 12.2 kt
+- 08R (080°): crosswind 1.9 kt from the left, headwind 10.8 kt
+- 26L (260°): crosswind 1.9 kt from the right, tailwind 10.8 kt
+- 04R (040°): crosswind 5.5 kt from the right, headwind 9.5 kt
+- 22L (220°): crosswind 5.5 kt from the left, tailwind 9.5 kt
