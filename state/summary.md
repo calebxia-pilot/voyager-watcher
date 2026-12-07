@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-07 04:37 America/Edmonton (2026-12-07T10:37:28Z)
+Generated: 2026-12-07 05:40 America/Edmonton (2026-12-07T11:40:31Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -13,10 +13,10 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 - DSS-43 (Canberra): 2026-12-06 23:58 America/Edmonton (2026-12-07T05:58:52Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-07 01:36 America/Edmonton (2026-12-07T07:36:54Z); X-band 40 bps, -160 dBm; 1 sample(s)
 - DSS-63 (Madrid): 2026-12-07 03:11 America/Edmonton (2026-12-07T09:11:26Z); X-band 40 bps, -160 dBm; 1 sample(s)
-- DSS-63 (Madrid): 2026-12-07 04:37 America/Edmonton (2026-12-07T10:37:23Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-07 04:37 America/Edmonton (2026-12-07T10:37:23Z); X-band 40 bps, -160 dBm; 1 sample(s)
+- DSS-63 (Madrid): 2026-12-07 05:40 America/Edmonton (2026-12-07T11:40:26Z) → ongoing; X-band 40 bps, -160 dBm; 1 sample(s)
 
 ### Voyager 2 (VGR2)
-- DSS-43 (Canberra): 2026-12-06 05:29 America/Edmonton (2026-12-06T11:29:25Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-06 06:25 America/Edmonton (2026-12-06T12:25:27Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-06 07:36 America/Edmonton (2026-12-06T13:36:57Z); X-band 160 bps, -160 dBm; 1 sample(s)
 - DSS-43 (Canberra): 2026-12-06 08:27 America/Edmonton (2026-12-06T14:27:05Z); X-band 160 bps, -160 dBm; 1 sample(s)
@@ -41,17 +41,17 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Latest PHNL wind
 
-Observed: 2026-12-07 04:00 America/Edmonton (2026-12-07T10:00:00Z)
-Wind: 060° at 19 kt, gusting 25 kt
+Observed: 2026-12-07 05:00 America/Edmonton (2026-12-07T11:00:00Z)
+Wind: 070° at 16 kt, gusting 26 kt
 Visibility: 10+ SM
 Ceiling: none (no BKN/OVC layer)
-Raw: `METAR PHNL 070953Z 06019G25KT 10SM FEW025 SCT050 24/17 A3016 RMK AO2 PK WND 07030/0936 SLP213 T02440167 402890233 $`
+Raw: `METAR PHNL 071053Z 07016G26KT 10SM FEW025 FEW050 24/17 A3015 RMK AO2 PK WND 04027/1020 SLP211 T02390167 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
 Gust values in parentheses.
 
-- 08R (080°): crosswind 6.5 kt from the left, headwind 17.9 kt (gust: 8.6 kt cross, HW 23.5 kt)
-- 26L (260°): crosswind 6.5 kt from the right, tailwind 17.9 kt (gust: 8.6 kt cross, TW 23.5 kt)
-- 04R (040°): crosswind 6.5 kt from the right, headwind 17.9 kt (gust: 8.6 kt cross, HW 23.5 kt)
-- 22L (220°): crosswind 6.5 kt from the left, tailwind 17.9 kt (gust: 8.6 kt cross, TW 23.5 kt)
+- 08R (080°): crosswind 2.8 kt from the left, headwind 15.8 kt (gust: 4.5 kt cross, HW 25.6 kt)
+- 26L (260°): crosswind 2.8 kt from the right, tailwind 15.8 kt (gust: 4.5 kt cross, TW 25.6 kt)
+- 04R (040°): crosswind 8 kt from the right, headwind 13.9 kt (gust: 13 kt cross, HW 22.5 kt)
+- 22L (220°): crosswind 8 kt from the left, tailwind 13.9 kt (gust: 13 kt cross, TW 22.5 kt)
