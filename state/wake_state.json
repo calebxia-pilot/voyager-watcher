@@ -1,30 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-07T12:41:39Z",
+    "ts_utc": "2026-12-07T14:08:00Z",
     "ok": true,
     "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-04T13:52:51Z",
-      "event_time_utc": "2026-12-04T11:22:33Z",
-      "delivered": true
-    },
-    {
-      "event": "power_dip",
-      "time_utc": "2026-12-05T02:50:16Z",
-      "event_time_utc": "2026-12-05T02:50:03Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-05T13:52:54Z",
-      "event_time_utc": "2026-12-05T11:40:14Z",
-      "delivered": true
-    },
     {
       "event": "phnl_crosswind",
       "time_utc": "2026-12-05T20:46:51Z",
@@ -36,13 +18,14 @@
       "time_utc": "2026-12-06T13:37:01Z",
       "event_time_utc": "2026-12-06T11:29:25Z",
       "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-07T14:08:03Z",
+      "event_time_utc": "2026-12-07T10:37:23Z",
+      "delivered": true
     }
   ],
-  "queue": {
-    "event": "voyager_lost",
-    "detail": "VGR2 signal lost after a gap (was on DSS-43). No dish is tracking it in the latest DSN snapshot.",
-    "time_utc": "2026-12-07T10:37:23Z",
-    "detected_utc": "2026-12-07T10:37:28Z"
-  },
+  "queue": null,
   "feed_down_since": null
 }
