@@ -1,37 +1,9 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-08T19:39:04Z",
+    "ts_utc": "2026-12-08T20:33:21Z",
     "ok": true,
-    "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-25",
-        "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-23",
-        "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-24",
-        "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -480.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      }
-    ],
+    "contacts": [],
     "anomalous": []
   },
   "sent": [
