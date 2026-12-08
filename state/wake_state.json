@@ -1,65 +1,50 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-08T14:11:15Z",
+    "ts_utc": "2026-12-08T15:21:30Z",
     "ok": true,
     "contacts": [
       {
         "spacecraft": "VGR1",
         "dish": "DSS-25",
         "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -89.0,
+        "signal_active": true,
+        "power_dbm": -160.0,
         "band": "X",
-        "data_rate_bps": 0.0
+        "data_rate_bps": 40.0
       },
       {
         "spacecraft": "VGR1",
         "dish": "DSS-23",
         "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -480.0,
+        "signal_active": true,
+        "power_dbm": -170.0,
         "band": "X",
-        "data_rate_bps": 0.0
+        "data_rate_bps": 40.0
       },
       {
         "spacecraft": "VGR1",
         "dish": "DSS-24",
         "station": "Goldstone",
-        "signal_active": false,
-        "power_dbm": -480.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR2",
-        "dish": "DSS-43",
-        "station": "Canberra",
         "signal_active": true,
-        "power_dbm": -160.0,
+        "power_dbm": -170.0,
         "band": "X",
-        "data_rate_bps": 160.0
+        "data_rate_bps": 40.0
       }
     ],
     "anomalous": []
   },
   "sent": [
     {
-      "event": "phnl_crosswind",
-      "time_utc": "2026-12-05T20:46:51Z",
-      "event_time_utc": "2026-12-05T20:00:00.000Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-06T13:37:01Z",
-      "event_time_utc": "2026-12-06T11:29:25Z",
-      "delivered": true
-    },
-    {
       "event": "voyager_lost",
       "time_utc": "2026-12-07T14:08:03Z",
       "event_time_utc": "2026-12-07T10:37:23Z",
+      "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-08T15:21:33Z",
+      "event_time_utc": "2026-12-08T15:21:30Z",
       "delivered": true
     }
   ],
