@@ -1,18 +1,22 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-09T15:27:21Z",
+    "ts_utc": "2026-12-09T17:09:19Z",
     "ok": true,
-    "contacts": [],
+    "contacts": [
+      {
+        "spacecraft": "VGR1",
+        "dish": "DSS-63",
+        "station": "Madrid",
+        "signal_active": true,
+        "power_dbm": -160.0,
+        "band": "X",
+        "data_rate_bps": 40.0
+      }
+    ],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-07T14:08:03Z",
-      "event_time_utc": "2026-12-07T10:37:23Z",
-      "delivered": true
-    },
     {
       "event": "voyager_lost",
       "time_utc": "2026-12-08T15:21:33Z",
@@ -29,6 +33,12 @@
       "event": "voyager_lost",
       "time_utc": "2026-12-09T13:49:57Z",
       "event_time_utc": "2026-12-09T08:37:54Z",
+      "delivered": true
+    },
+    {
+      "event": "voyager_acquired",
+      "time_utc": "2026-12-09T17:09:21Z",
+      "event_time_utc": "2026-12-09T17:09:19Z",
       "delivered": true
     }
   ],
