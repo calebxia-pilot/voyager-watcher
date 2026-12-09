@@ -1,7 +1,7 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-09T03:11:59Z",
+    "ts_utc": "2026-12-09T04:50:50Z",
     "ok": true,
     "contacts": [
       {
@@ -11,7 +11,7 @@
         "signal_active": true,
         "power_dbm": -160.0,
         "band": "X",
-        "data_rate_bps": 40.0
+        "data_rate_bps": 24.99
       }
     ],
     "anomalous": []
@@ -36,6 +36,11 @@
       "delivered": true
     }
   ],
-  "queue": null,
+  "queue": {
+    "event": "phnl_crosswind",
+    "detail": "PHNL crosswind component of 15 kt or more on 26L/08R. 08R (080°): 7.5 kt from the left; gust component 16.5 kt 26L (260°): 7.5 kt from the right; gust component 16.5 kt. wind 050° at 15 kt, gusting 33 kt. Raw: METAR PHNL 090353Z 05015G33KT 10SM -RA FEW020 BKN040 BKN055 24/18 A3015 RMK AO2 PK WND 06033/0348 RAB42 SLP209 P0000 T02390178 $",
+    "time_utc": "2026-12-09T04:00:00.000Z",
+    "detected_utc": "2026-12-09T04:50:56Z"
+  },
   "feed_down_since": null
 }
