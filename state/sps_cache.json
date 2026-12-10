@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-10T07:56:56Z",
- "start": "2026-344T01:56:56",
- "end": "2026-345T01:56:56",
+ "fetched_utc": "2026-12-10T10:03:51Z",
+ "start": "2026-344T04:03:51",
+ "end": "2026-345T04:03:51",
  "items": [
   {
    "soecode": "A",
@@ -22,26 +22,6 @@
    "configcode": "N00K",
    "facility": 63,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
-  },
-  {
-   "soecode": "C",
-   "week": 50,
-   "activity": "HP CMD U/L      ",
-   "year": 2026,
-   "bot": "2026-344T04:25:00",
-   "nib": " ",
-   "projuser": "VGR2",
-   "endtime": "2026-344T08:45:00",
-   "starttime": "2026-344T03:35:00",
-   "eot": "2026-344T08:25:00",
-   "version": 108,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11850103,
-   "scheduleitemid": 23636959,
-   "configcode": "0060",
-   "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
   }
  ]
 }
