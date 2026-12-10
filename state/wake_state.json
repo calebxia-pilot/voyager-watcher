@@ -1,19 +1,9 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-10T10:03:46Z",
+    "ts_utc": "2026-12-10T11:50:24Z",
     "ok": true,
-    "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-63",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 40.0
-      }
-    ],
+    "contacts": [],
     "anomalous": []
   },
   "sent": [
