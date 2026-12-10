@@ -1,6 +1,6 @@
 # DSN / PHNL watcher summary
 
-Generated: 2026-12-09 17:14 America/Edmonton (2026-12-09T23:14:25Z)
+Generated: 2026-12-09 18:27 America/Edmonton (2026-12-10T00:27:27Z)
 Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Voyager contacts — last 24 hours
@@ -27,23 +27,24 @@ Window: last 24 hours. Times below are America/Edmonton with UTC in parentheses.
 
 ## Offline / anomalous dishes (latest snapshot)
 
+- DSS-26 (Goldstone): offline — Antenna Calibration
 - DSS-14 (Goldstone): offline — Engineering Upgrades
-- DSS-25 (Goldstone): offline — Antenna Preventative Maintenance
 - DSS-55 (Madrid): offline — Engineering Upgrades
 - DSS-36 (Canberra): offline — Antenna Preventative Maintenance
 
 ## Latest PHNL wind
 
-Observed: 2026-12-09 17:00 America/Edmonton (2026-12-09T23:00:00Z)
-Wind: 040° at 12 kt
+Observed: 2026-12-09 18:00 America/Edmonton (2026-12-10T00:00:00Z)
+Wind: 060° at 16 kt, gusting 24 kt
 Visibility: 10+ SM
-Ceiling: 5500 ft
-Raw: `METAR PHNL 092253Z 04012KT 10SM -RA FEW022 SCT035 BKN055 27/18 A3014 RMK AO2 PK WND 07029/2210 RAE01B47 SLP206 P0000 T02720178 $`
+Ceiling: 4500 ft
+Raw: `METAR PHNL 092353Z 06016G24KT 10SM -RA FEW022 SCT035 BKN045 24/19 A3013 RMK AO2 RAE14B43 SLP203 P0000 60000 T02390194 10278 20239 56019 $`
 
 Crosswind / headwind for PHNL 26L/08R (~260°/080°) and 04R/22L (~040°/220°).
 Crosswind is the component from the left or right of the nose; headwind is positive, tailwind negative.
+Gust values in parentheses.
 
-- 08R (080°): crosswind 7.7 kt from the left, headwind 9.2 kt
-- 26L (260°): crosswind 7.7 kt from the right, tailwind 9.2 kt
-- 04R (040°): no crosswind, headwind 12 kt
-- 22L (220°): no crosswind, tailwind 12 kt
+- 08R (080°): crosswind 5.5 kt from the left, headwind 15 kt (gust: 8.2 kt cross, HW 22.6 kt)
+- 26L (260°): crosswind 5.5 kt from the right, tailwind 15 kt (gust: 8.2 kt cross, TW 22.6 kt)
+- 04R (040°): crosswind 5.5 kt from the right, headwind 15 kt (gust: 8.2 kt cross, HW 22.6 kt)
+- 22L (220°): crosswind 5.5 kt from the left, tailwind 15 kt (gust: 8.2 kt cross, TW 22.6 kt)
