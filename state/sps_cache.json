@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-11T06:22:51Z",
- "start": "2026-345T00:22:51",
- "end": "2026-346T00:22:51",
+ "fetched_utc": "2026-12-11T08:25:34Z",
+ "start": "2026-345T02:25:34",
+ "end": "2026-346T02:25:34",
  "items": [
   {
    "soecode": "A",
@@ -22,6 +22,26 @@
    "configcode": "N00K",
    "facility": 63,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "D",
+   "week": 50,
+   "activity": "HP TLCS0400 U/L ",
+   "year": 2026,
+   "bot": "2026-346T01:45:00",
+   "nib": " ",
+   "projuser": "VGR1",
+   "endtime": "2026-346T06:00:00",
+   "starttime": "2026-346T00:55:00",
+   "eot": "2026-346T05:45:00",
+   "version": 111,
+   "activitytype": "SSPA",
+   "wrkcat": "1A1",
+   "activityid": 11850099,
+   "scheduleitemid": 23636955,
+   "configcode": "0060",
+   "facility": 43,
+   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
   },
   {
    "soecode": "B",
