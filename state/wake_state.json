@@ -1,28 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-18T08:03:44Z",
+    "ts_utc": "2026-12-18T14:57:08Z",
     "ok": true,
-    "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-63",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 40.0
-      }
-    ],
+    "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_acquired",
-      "time_utc": "2026-12-16T00:19:19Z",
-      "event_time_utc": "2026-12-16T00:19:12Z",
-      "delivered": true
-    },
     {
       "event": "voyager_lost",
       "time_utc": "2026-12-16T20:29:35Z",
@@ -34,13 +18,14 @@
       "time_utc": "2026-12-17T22:56:39Z",
       "event_time_utc": "2026-12-17T22:56:35Z",
       "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-18T14:57:11Z",
+      "event_time_utc": "2026-12-18T14:57:08Z",
+      "delivered": true
     }
   ],
-  "queue": {
-    "event": "voyager_acquired",
-    "detail": "VGR1 signal acquired after a gap on DSS-63 (Madrid, X 40 bps, -160 dBm).",
-    "time_utc": "2026-12-18T08:03:44Z",
-    "detected_utc": "2026-12-18T08:03:48Z"
-  },
+  "queue": null,
   "feed_down_since": null
 }
