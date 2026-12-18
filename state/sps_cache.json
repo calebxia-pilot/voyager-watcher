@@ -1,28 +1,8 @@
 {
- "fetched_utc": "2026-12-18T02:01:24Z",
- "start": "2026-351T20:01:24",
- "end": "2026-352T20:01:24",
+ "fetched_utc": "2026-12-18T08:03:48Z",
+ "start": "2026-352T02:03:48",
+ "end": "2026-353T02:03:48",
  "items": [
-  {
-   "soecode": "D",
-   "week": 51,
-   "activity": "HP CMD U/L      ",
-   "year": 2026,
-   "bot": "2026-351T21:45:00",
-   "nib": " ",
-   "projuser": "VGR1",
-   "endtime": "2026-352T02:00:00",
-   "starttime": "2026-351T20:55:00",
-   "eot": "2026-352T01:45:00",
-   "version": 99,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11899757,
-   "scheduleitemid": 23691144,
-   "configcode": "0060",
-   "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
-  },
   {
    "soecode": "A",
    "week": 51,
@@ -41,6 +21,26 @@
    "scheduleitemid": 24819533,
    "configcode": "N00K",
    "facility": 63,
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "A",
+   "week": 51,
+   "activity": "CMD D/L         ",
+   "year": 2026,
+   "bot": "2026-352T21:10:00",
+   "nib": " ",
+   "projuser": "VGR1",
+   "endtime": "2026-353T01:55:00",
+   "starttime": "2026-352T20:45:00",
+   "eot": "2026-353T01:40:00",
+   "version": 99,
+   "activitytype": "SSPA",
+   "wrkcat": "1A1",
+   "activityid": 12934043,
+   "scheduleitemid": 24819532,
+   "configcode": "N00K",
+   "facility": 43,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   },
   {
