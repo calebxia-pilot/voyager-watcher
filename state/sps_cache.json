@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-20T15:15:52Z",
- "start": "2026-354T09:15:52",
- "end": "2026-355T09:15:52",
+ "fetched_utc": "2026-12-21T01:34:06Z",
+ "start": "2026-354T19:34:06",
+ "end": "2026-355T19:34:06",
  "items": [
   {
    "soecode": "A",
@@ -14,7 +14,7 @@
    "endtime": "2026-355T10:05:00",
    "starttime": "2026-355T05:25:00",
    "eot": "2026-355T09:50:00",
-   "version": 82,
+   "version": 83,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11935176,
