@@ -1,61 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-22T11:57:54Z",
+    "ts_utc": "2026-12-22T19:08:11Z",
     "ok": true,
-    "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-54",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -170.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-53",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 160.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-65",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -170.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR2",
-        "dish": "DSS-43",
-        "station": "Canberra",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 160.0
-      }
-    ],
+    "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_acquired",
-      "time_utc": "2026-12-19T23:50:45Z",
-      "event_time_utc": "2026-12-19T23:50:42Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-20T15:15:52Z",
-      "event_time_utc": "2026-12-20T15:15:43Z",
-      "delivered": true
-    },
     {
       "event": "voyager_acquired",
       "time_utc": "2026-12-21T01:34:06Z",
@@ -67,13 +18,14 @@
       "time_utc": "2026-12-21T17:27:59Z",
       "event_time_utc": "2026-12-21T07:51:26Z",
       "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-22T19:08:18Z",
+      "event_time_utc": "2026-12-22T19:08:11Z",
+      "delivered": true
     }
   ],
-  "queue": {
-    "event": "voyager_acquired",
-    "detail": "VGR1 signal acquired after a gap on DSS-53 (Madrid, X 160 bps, -160 dBm); DSS-54 (Madrid, X 0 bps, -170 dBm); DSS-65 (Madrid, X 0 bps, -170 dBm).",
-    "time_utc": "2026-12-22T11:57:54Z",
-    "detected_utc": "2026-12-22T11:57:57Z"
-  },
+  "queue": null,
   "feed_down_since": null
 }
