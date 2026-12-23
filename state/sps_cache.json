@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-22T19:08:18Z",
- "start": "2026-356T13:08:18",
- "end": "2026-357T13:08:18",
+ "fetched_utc": "2026-12-23T11:09:12Z",
+ "start": "2026-357T05:09:12",
+ "end": "2026-358T05:09:12",
  "items": [
   {
    "soecode": "A",
@@ -14,7 +14,7 @@
    "endtime": "2026-357T11:00:00",
    "starttime": "2026-357T05:20:00",
    "eot": "2026-357T10:45:00",
-   "version": 86,
+   "version": 89,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11935172,
@@ -22,46 +22,6 @@
    "configcode": "N00K",
    "facility": 63,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
-  },
-  {
-   "soecode": "A",
-   "week": 52,
-   "activity": "SCIENCE         ",
-   "year": 2026,
-   "bot": "2026-356T19:30:00",
-   "nib": " ",
-   "projuser": "VGR2",
-   "endtime": "2026-356T21:00:00",
-   "starttime": "2026-356T19:05:00",
-   "eot": "2026-356T20:40:00",
-   "version": 86,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 12934050,
-   "scheduleitemid": 24819539,
-   "configcode": "N00K",
-   "facility": 43,
-   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
-  },
-  {
-   "soecode": "C",
-   "week": 52,
-   "activity": "HP CMD U/L      ",
-   "year": 2026,
-   "bot": "2026-357T05:50:00",
-   "nib": " ",
-   "projuser": "VGR2",
-   "endtime": "2026-357T12:20:00",
-   "starttime": "2026-357T05:00:00",
-   "eot": "2026-357T12:00:00",
-   "version": 86,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11935173,
-   "scheduleitemid": 23729843,
-   "configcode": "0060",
-   "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
   }
  ]
 }
