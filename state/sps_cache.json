@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-23T17:54:27Z",
- "start": "2026-357T11:54:27",
- "end": "2026-358T11:54:27",
+ "fetched_utc": "2026-12-24T09:58:58Z",
+ "start": "2026-358T03:58:58",
+ "end": "2026-359T03:58:58",
  "items": [
   {
    "soecode": "A",
@@ -39,6 +39,26 @@
    "wrkcat": "1A1",
    "activityid": 11935171,
    "scheduleitemid": 23729841,
+   "configcode": "N00K",
+   "facility": 43,
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "A",
+   "week": 52,
+   "activity": "FULMRO          ",
+   "year": 2026,
+   "bot": "2026-358T22:55:00",
+   "nib": " ",
+   "projuser": "VGR2",
+   "endtime": "2026-359T11:15:00",
+   "starttime": "2026-358T22:30:00",
+   "eot": "2026-359T10:55:00",
+   "version": 89,
+   "activitytype": "SSPA",
+   "wrkcat": "1A1",
+   "activityid": 11935169,
+   "scheduleitemid": 23729839,
    "configcode": "N00K",
    "facility": 43,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
