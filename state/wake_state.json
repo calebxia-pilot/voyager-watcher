@@ -1,18 +1,22 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-25T16:43:53Z",
+    "ts_utc": "2026-12-25T21:40:06Z",
     "ok": true,
-    "contacts": [],
+    "contacts": [
+      {
+        "spacecraft": "VGR1",
+        "dish": "DSS-43",
+        "station": "Canberra",
+        "signal_active": true,
+        "power_dbm": -160.0,
+        "band": "X",
+        "data_rate_bps": 160.0
+      }
+    ],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-23T17:54:27Z",
-      "event_time_utc": "2026-12-23T17:54:23Z",
-      "delivered": true
-    },
     {
       "event": "voyager_lost",
       "time_utc": "2026-12-24T17:10:43Z",
@@ -29,6 +33,12 @@
       "event": "voyager_lost",
       "time_utc": "2026-12-25T16:43:58Z",
       "event_time_utc": "2026-12-25T16:43:53Z",
+      "delivered": true
+    },
+    {
+      "event": "voyager_acquired",
+      "time_utc": "2026-12-25T21:40:10Z",
+      "event_time_utc": "2026-12-25T21:40:06Z",
       "delivered": true
     }
   ],
