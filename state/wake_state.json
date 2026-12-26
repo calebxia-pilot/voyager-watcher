@@ -1,46 +1,12 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-26T14:37:41Z",
+    "ts_utc": "2026-12-26T19:06:22Z",
     "ok": true,
-    "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-54",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -170.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-53",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 160.0
-      },
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-65",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -170.0,
-        "band": "X",
-        "data_rate_bps": 0.0
-      }
-    ],
+    "contacts": [],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-24T17:10:43Z",
-      "event_time_utc": "2026-12-24T17:10:16Z",
-      "delivered": true
-    },
     {
       "event": "voyager_acquired",
       "time_utc": "2026-12-25T02:25:13Z",
@@ -69,6 +35,12 @@
       "event": "voyager_acquired",
       "time_utc": "2026-12-26T14:37:47Z",
       "event_time_utc": "2026-12-26T07:51:59Z",
+      "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-26T19:06:31Z",
+      "event_time_utc": "2026-12-26T19:06:22Z",
       "delivered": true
     }
   ],
