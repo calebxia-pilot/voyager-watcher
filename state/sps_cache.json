@@ -1,28 +1,8 @@
 {
- "fetched_utc": "2026-12-25T21:40:10Z",
- "start": "2026-359T15:40:10",
- "end": "2026-360T15:40:10",
+ "fetched_utc": "2026-12-26T01:48:08Z",
+ "start": "2026-359T19:48:08",
+ "end": "2026-360T19:48:08",
  "items": [
-  {
-   "soecode": "D",
-   "week": 52,
-   "activity": "HP TLCS2340 U/L ",
-   "year": 2026,
-   "bot": "2026-359T20:35:00",
-   "nib": " ",
-   "projuser": "VGR1",
-   "endtime": "2026-360T01:30:00",
-   "starttime": "2026-359T19:45:00",
-   "eot": "2026-360T01:15:00",
-   "version": 93,
-   "activitytype": "SSPA",
-   "wrkcat": "1A1",
-   "activityid": 11935167,
-   "scheduleitemid": 23729837,
-   "configcode": "0060",
-   "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
-  },
   {
    "soecode": "A",
    "week": 52,
