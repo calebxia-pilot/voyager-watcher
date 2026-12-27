@@ -1,7 +1,7 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-27T20:07:23Z",
+    "ts_utc": "2026-12-27T23:49:52Z",
     "ok": true,
     "contacts": [
       {
@@ -9,26 +9,14 @@
         "dish": "DSS-43",
         "station": "Canberra",
         "signal_active": false,
-        "power_dbm": -180.0,
+        "power_dbm": -480.0,
         "band": "X",
-        "data_rate_bps": 0.0
+        "data_rate_bps": 40.0
       }
     ],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-25T16:43:58Z",
-      "event_time_utc": "2026-12-25T16:43:53Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_acquired",
-      "time_utc": "2026-12-25T21:40:10Z",
-      "event_time_utc": "2026-12-25T21:40:06Z",
-      "delivered": true
-    },
     {
       "event": "voyager_lost",
       "time_utc": "2026-12-26T01:48:08Z",
@@ -51,6 +39,12 @@
       "event": "voyager_lost",
       "time_utc": "2026-12-27T15:41:35Z",
       "event_time_utc": "2026-12-27T15:41:15Z",
+      "delivered": true
+    },
+    {
+      "event": "phnl_crosswind",
+      "time_utc": "2026-12-27T23:49:57Z",
+      "event_time_utc": "2026-12-27T23:00:00.000Z",
       "delivered": true
     }
   ],
