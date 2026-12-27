@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-26T19:06:31Z",
- "start": "2026-360T13:06:31",
- "end": "2026-361T13:06:31",
+ "fetched_utc": "2026-12-27T08:40:45Z",
+ "start": "2026-361T02:40:45",
+ "end": "2026-362T02:40:45",
  "items": [
   {
    "soecode": "A",
@@ -26,6 +26,26 @@
   {
    "soecode": "A",
    "week": 52,
+   "activity": "CMD D/L         ",
+   "year": 2026,
+   "bot": "2026-361T20:25:00",
+   "nib": " ",
+   "projuser": "VGR1",
+   "endtime": "2026-362T01:40:00",
+   "starttime": "2026-361T20:00:00",
+   "eot": "2026-362T01:25:00",
+   "version": 93,
+   "activitytype": "SSPA",
+   "wrkcat": "1A1",
+   "activityid": 11935162,
+   "scheduleitemid": 23729832,
+   "configcode": "N00K",
+   "facility": 43,
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "A",
+   "week": 52,
    "activity": "SCIENCE         ",
    "year": 2026,
    "bot": "2026-361T06:00:00",
@@ -42,6 +62,46 @@
    "configcode": "N00K",
    "facility": 43,
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "A",
+   "week": 53,
+   "activity": "ARY S BLF D/L   ",
+   "year": 2026,
+   "bot": "2026-362T01:35:00",
+   "nib": " ",
+   "projuser": "VGR2",
+   "endtime": "2026-362T09:45:00",
+   "starttime": "2026-362T01:10:00",
+   "eot": "2026-362T09:30:00",
+   "version": 78,
+   "activitytype": "ARRAY",
+   "wrkcat": "1A1",
+   "activityid": 12165094,
+   "scheduleitemid": 23978694,
+   "configcode": "N00K",
+   "facility": 35,
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
+  },
+  {
+   "soecode": "D",
+   "week": 53,
+   "activity": "ARY R35 BLF D/L ",
+   "year": 2026,
+   "bot": "2026-362T01:35:00",
+   "nib": " ",
+   "projuser": "VGR2",
+   "endtime": "2026-362T09:45:00",
+   "starttime": "2026-362T01:10:00",
+   "eot": "2026-362T09:30:00",
+   "version": 78,
+   "activitytype": "ARRAY",
+   "wrkcat": "1A1",
+   "activityid": 12165094,
+   "scheduleitemid": 23778575,
+   "configcode": "R061",
+   "facility": 34,
+   "equipmentlist": "ARRAY,NMC,RRPB=2,TLPA=2,XHMT"
   }
  ]
 }
