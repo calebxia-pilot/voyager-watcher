@@ -1,26 +1,17 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-28T03:47:10Z",
+    "ts_utc": "2026-12-28T12:33:38Z",
     "ok": true,
     "contacts": [
       {
         "spacecraft": "VGR2",
-        "dish": "DSS-34",
+        "dish": "DSS-43",
         "station": "Canberra",
         "signal_active": true,
         "power_dbm": -160.0,
         "band": "X",
         "data_rate_bps": 160.0
-      },
-      {
-        "spacecraft": "VGR2",
-        "dish": "DSS-35",
-        "station": "Canberra",
-        "signal_active": true,
-        "power_dbm": -170.0,
-        "band": "X",
-        "data_rate_bps": 0.0
       }
     ],
     "anomalous": []
@@ -57,6 +48,11 @@
       "delivered": true
     }
   ],
-  "queue": null,
+  "queue": {
+    "event": "unexpected_antenna",
+    "detail": "VGR2 unexpectedly appeared on DSS-43 (Canberra, X 160 bps, -160 dBm) while already tracked on DSS-34, DSS-35.",
+    "time_utc": "2026-12-28T12:33:38Z",
+    "detected_utc": "2026-12-28T12:33:45Z"
+  },
   "feed_down_since": null
 }
