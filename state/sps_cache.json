@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2026-12-29T13:04:41Z",
- "start": "2026-363T07:04:41",
- "end": "2026-364T07:04:41",
+ "fetched_utc": "2026-12-29T20:44:53Z",
+ "start": "2026-363T14:44:53",
+ "end": "2026-364T14:44:53",
  "items": [
   {
    "soecode": "R",
@@ -14,7 +14,7 @@
    "endtime": "2026-364T11:25:00",
    "starttime": "2026-364T06:45:00",
    "eot": "2026-364T11:10:00",
-   "version": 79,
+   "version": 81,
    "activitytype": "ARRAY",
    "wrkcat": "1A1",
    "activityid": 12205154,
@@ -34,7 +34,7 @@
    "endtime": "2026-364T11:25:00",
    "starttime": "2026-364T06:45:00",
    "eot": "2026-364T11:10:00",
-   "version": 79,
+   "version": 81,
    "activitytype": "ARRAY",
    "wrkcat": "1A1",
    "activityid": 12205154,
@@ -54,7 +54,7 @@
    "endtime": "2026-364T11:25:00",
    "starttime": "2026-364T06:45:00",
    "eot": "2026-364T11:10:00",
-   "version": 79,
+   "version": 81,
    "activitytype": "ARRAY",
    "wrkcat": "1A1",
    "activityid": 12205154,
@@ -64,24 +64,24 @@
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   },
   {
-   "soecode": "C",
+   "soecode": "A",
    "week": 53,
-   "activity": "HP CMD U/L      ",
+   "activity": "SCIENCE         ",
    "year": 2026,
-   "bot": "2026-364T01:50:00",
+   "bot": "2026-364T01:25:00",
    "nib": " ",
    "projuser": "VGR2",
    "endtime": "2026-364T06:45:00",
    "starttime": "2026-364T01:00:00",
    "eot": "2026-364T06:25:00",
-   "version": 79,
+   "version": 81,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11980143,
    "scheduleitemid": 23778571,
-   "configcode": "0060",
+   "configcode": "N00K",
    "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXH,TLPA,UPL,XHMT"
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   }
  ]
 }
