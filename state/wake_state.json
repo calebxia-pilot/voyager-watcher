@@ -1,17 +1,35 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-30T01:41:22Z",
+    "ts_utc": "2026-12-30T08:41:48Z",
     "ok": true,
     "contacts": [
       {
-        "spacecraft": "VGR2",
-        "dish": "DSS-43",
-        "station": "Canberra",
+        "spacecraft": "VGR1",
+        "dish": "DSS-53",
+        "station": "Madrid",
         "signal_active": true,
         "power_dbm": -160.0,
         "band": "X",
         "data_rate_bps": 160.0
+      },
+      {
+        "spacecraft": "VGR1",
+        "dish": "DSS-56",
+        "station": "Madrid",
+        "signal_active": true,
+        "power_dbm": -170.0,
+        "band": "X",
+        "data_rate_bps": 0.0
+      },
+      {
+        "spacecraft": "VGR1",
+        "dish": "DSS-65",
+        "station": "Madrid",
+        "signal_active": true,
+        "power_dbm": -170.0,
+        "band": "X",
+        "data_rate_bps": 0.0
       }
     ],
     "anomalous": []
@@ -48,6 +66,11 @@
       "delivered": true
     }
   ],
-  "queue": null,
+  "queue": {
+    "event": "voyager_lost",
+    "detail": "VGR2 signal lost after a gap (was on DSS-43). No dish is tracking it in the latest DSN snapshot.",
+    "time_utc": "2026-12-30T08:41:48Z",
+    "detected_utc": "2026-12-30T08:41:59Z"
+  },
   "feed_down_since": null
 }
