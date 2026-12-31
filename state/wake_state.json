@@ -1,7 +1,7 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-31T18:08:49Z",
+    "ts_utc": "2026-12-31T23:36:33Z",
     "ok": true,
     "contacts": [
       {
@@ -9,7 +9,7 @@
         "dish": "DSS-43",
         "station": "Canberra",
         "signal_active": false,
-        "power_dbm": -480.0,
+        "power_dbm": -160.0,
         "band": "X",
         "data_rate_bps": 0.0
       }
