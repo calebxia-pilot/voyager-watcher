@@ -1,43 +1,22 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2026-12-31T10:34:19Z",
+    "ts_utc": "2026-12-31T18:08:49Z",
     "ok": true,
     "contacts": [
-      {
-        "spacecraft": "VGR1",
-        "dish": "DSS-63",
-        "station": "Madrid",
-        "signal_active": true,
-        "power_dbm": -160.0,
-        "band": "X",
-        "data_rate_bps": 160.0
-      },
       {
         "spacecraft": "VGR2",
         "dish": "DSS-43",
         "station": "Canberra",
-        "signal_active": true,
-        "power_dbm": -160.0,
+        "signal_active": false,
+        "power_dbm": -480.0,
         "band": "X",
-        "data_rate_bps": 160.0
+        "data_rate_bps": 0.0
       }
     ],
     "anomalous": []
   },
   "sent": [
-    {
-      "event": "unexpected_antenna",
-      "time_utc": "2026-12-28T22:57:34Z",
-      "event_time_utc": "2026-12-28T12:33:38Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_acquired",
-      "time_utc": "2026-12-29T13:04:41Z",
-      "event_time_utc": "2026-12-29T13:04:28Z",
-      "delivered": true
-    },
     {
       "event": "voyager_lost",
       "time_utc": "2026-12-29T20:44:53Z",
@@ -49,13 +28,14 @@
       "time_utc": "2026-12-30T16:36:43Z",
       "event_time_utc": "2026-12-30T08:41:48Z",
       "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2026-12-31T18:08:54Z",
+      "event_time_utc": "2026-12-31T18:08:49Z",
+      "delivered": true
     }
   ],
-  "queue": {
-    "event": "voyager_acquired",
-    "detail": "VGR1 signal acquired after a gap on DSS-63 (Madrid, X 160 bps, -160 dBm).",
-    "time_utc": "2026-12-31T10:34:19Z",
-    "detected_utc": "2026-12-31T10:34:22Z"
-  },
+  "queue": null,
   "feed_down_since": null
 }
