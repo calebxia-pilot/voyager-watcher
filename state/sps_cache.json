@@ -1,7 +1,7 @@
 {
- "fetched_utc": "2027-01-01T12:39:28Z",
- "start": "2027-001T06:39:28",
- "end": "2027-002T06:39:28",
+ "fetched_utc": "2027-01-01T20:31:15Z",
+ "start": "2027-001T14:31:15",
+ "end": "2027-002T14:31:15",
  "items": [
   {
    "soecode": "D",
@@ -14,7 +14,7 @@
    "endtime": "2027-002T01:00:00",
    "starttime": "2027-001T19:55:00",
    "eot": "2027-002T00:45:00",
-   "version": 90,
+   "version": 91,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11980137,
@@ -34,7 +34,7 @@
    "endtime": "2027-002T09:05:00",
    "starttime": "2027-002T04:35:00",
    "eot": "2027-002T08:50:00",
-   "version": 90,
+   "version": 91,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
    "activityid": 11980135,
@@ -44,24 +44,24 @@
    "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   },
   {
-   "soecode": "B",
+   "soecode": "A",
    "week": 53,
-   "activity": "BLF U/L         ",
+   "activity": "SCIENCE         ",
    "year": 2026,
-   "bot": "2027-001T08:35:00",
+   "bot": "2027-002T07:40:00",
    "nib": " ",
    "projuser": "VGR2",
-   "endtime": "2027-001T13:10:00",
-   "starttime": "2027-001T07:50:00",
-   "eot": "2027-001T12:50:00",
-   "version": 90,
+   "endtime": "2027-002T12:50:00",
+   "starttime": "2027-002T07:15:00",
+   "eot": "2027-002T12:30:00",
+   "version": 91,
    "activitytype": "SSPA",
    "wrkcat": "1A1",
-   "activityid": 12205142,
-   "scheduleitemid": 24022330,
-   "configcode": "0057",
+   "activityid": 11980136,
+   "scheduleitemid": 23778564,
+   "configcode": "N00K",
    "facility": 43,
-   "equipmentlist": "CCP,NMC,RRPB,STXL,TLPA,UPL,XHMT"
+   "equipmentlist": "NMC,RRPB,TLPA,XHMT"
   }
  ]
 }

@@ -1,17 +1,17 @@
 {
   "version": 1,
   "last_dsn": {
-    "ts_utc": "2027-01-01T12:39:23Z",
+    "ts_utc": "2027-01-01T20:31:09Z",
     "ok": true,
     "contacts": [
       {
-        "spacecraft": "VGR2",
+        "spacecraft": "VGR1",
         "dish": "DSS-43",
         "station": "Canberra",
-        "signal_active": true,
-        "power_dbm": -160.0,
+        "signal_active": false,
+        "power_dbm": -480.0,
         "band": "X",
-        "data_rate_bps": 160.0
+        "data_rate_bps": 0.0
       }
     ],
     "anomalous": []
@@ -19,28 +19,17 @@
   "sent": [
     {
       "event": "voyager_lost",
-      "time_utc": "2026-12-29T20:44:53Z",
-      "event_time_utc": "2026-12-29T20:44:46Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_lost",
-      "time_utc": "2026-12-30T16:36:43Z",
-      "event_time_utc": "2026-12-30T08:41:48Z",
-      "delivered": true
-    },
-    {
-      "event": "voyager_lost",
       "time_utc": "2026-12-31T18:08:54Z",
       "event_time_utc": "2026-12-31T18:08:49Z",
       "delivered": true
+    },
+    {
+      "event": "voyager_lost",
+      "time_utc": "2027-01-01T20:31:15Z",
+      "event_time_utc": "2027-01-01T20:31:09Z",
+      "delivered": true
     }
   ],
-  "queue": {
-    "event": "voyager_acquired",
-    "detail": "VGR2 signal acquired after a gap on DSS-43 (Canberra, X 160 bps, -160 dBm).",
-    "time_utc": "2027-01-01T12:39:23Z",
-    "detected_utc": "2027-01-01T12:39:28Z"
-  },
+  "queue": null,
   "feed_down_since": null
 }
